@@ -1,5 +1,5 @@
-from ayon_server.addons import BaseServerAddon
+from .addon import OCIODistAddon
 
-
-class OCIODistAddon(BaseServerAddon):
-    pass
+__all__ = (
+    "OCIODistAddon",
+)
